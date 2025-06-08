@@ -156,18 +156,18 @@
 
 #### 32位
 
-* [2012 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2012/2012LV-WinChn.exe)
-* [2012 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2012/2012LV-WinEng.exe)
-* [2012 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2012/2012LV-WinFre.exe)
-* [2012 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2012/2012LV-WinGer.exe)
-* [2012 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2012/2012LV-WinJpn.exe)
-* [2012 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2012/2012LV-WinKor.exe)
+* [2012 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2012/2012LV-WinChn.exe)
+* [2012 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2012/2012LV-WinEng.exe)
+* [2012 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2012/2012LV-WinFre.exe)
+* [2012 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2012/2012LV-WinGer.exe)
+* [2012 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2012/2012LV-WinJpn.exe)
+* [2012 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2012/2012LV-WinKor.exe)
 * [2012 32位 f5Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2012/2012%20f5%20Patch/LV2012_f5Patch.zip)
 * [2012 32位 Runtime]()
 
 #### 64位
 
-* [2012 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-64bit.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2012/2012LV-64bit.exe)
+* [2012 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012LV-64bit.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2012/2012LV-64bit.exe)
 * [2012 64位 f3Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2012/2012%20f3%20Patch/LV2012_f3Patch-64.zip)
 * [2012 64位 Runtime]()
 
@@ -192,7 +192,7 @@
 
 #### 64位
 
-* [2012 SP1 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012sp1LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2012%20SP1/2012sp1LV-64WinEng.exe)
+* [2012 SP1 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2012sp1LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2012%20SP1/2012sp1LV-64WinEng.exe)
 * [2012 SP1 64位 f9Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2012%20SP1/2012%20SP1%20f9%20Patch/LV2012SP1_f9Patch-64.zip)
 * [2012 SP1 64位 Runtime]()
 
@@ -206,18 +206,18 @@
 
 #### 32位
 
-* [2013 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2013/2013LV-WinChn.exe)
-* [2013 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2013/2013LV-WinEng.exe)
-* [2013 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2013/2013LV-WinFre.exe)
-* [2013 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2013/2013LV-WinGer.exe)
-* [2013 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2013/2013LV-WinJpn.exe)
-* [2013 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2013/2013LV-WinKor.exe)
+* [2013 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2013/2013LV-WinChn.exe)
+* [2013 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2013/2013LV-WinEng.exe)
+* [2013 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2013/2013LV-WinFre.exe)
+* [2013 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2013/2013LV-WinGer.exe)
+* [2013 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2013/2013LV-WinJpn.exe)
+* [2013 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2013/2013LV-WinKor.exe)
 * [2013 32位 f2Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2013/2013%20f2%20Patch/LV2013_f2Patch.zip)
 * [2013 32位 Runtime]()
 
 #### 64位
 
-* [2013 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2013/2013LV-64WinEng.exe)
+* [2013 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2013/2013LV-64WinEng.exe)
 * [2013 64位 f3Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2013/2013%20f3%20Patch/LV2013_f3Patch-64.zip)
 * [2013 64位 Runtime]()
 
@@ -242,7 +242,7 @@
 
 #### 64位
 
-* [2013 SP1 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013sp1LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2013%20SP1/2013sp1LV-64WinEng.exe)
+* [2013 SP1 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2013sp1LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2013%20SP1/2013sp1LV-64WinEng.exe)
 * [2013 SP1 64位 f6Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2013%20SP1/2013%20SP1%20f6%20Patch/LV2013SP1_f6Patch-64.zip)
 * [2013 SP1 64位 Runtime]()
 
@@ -256,18 +256,18 @@
 
 #### 32位
 
-* [2014 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2014/2014LV-WinChn.exe)
-* [2014 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2014/2014LV-WinEng.exe)
-* [2014 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2014/2014LV-WinFre.exe)
-* [2014 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2014/2014LV-WinGer.exe)
-* [2014 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2014/2014LV-WinJpn.exe)
-* [2014 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2014/2014LV-WinKor.exe)
+* [2014 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2014/2014LV-WinChn.exe)
+* [2014 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2014/2014LV-WinEng.exe)
+* [2014 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2014/2014LV-WinFre.exe)
+* [2014 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2014/2014LV-WinGer.exe)
+* [2014 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2014/2014LV-WinJpn.exe)
+* [2014 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2014/2014LV-WinKor.exe)
 * [2014 32位 f2Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2014/2014%20f2%20Patch/LV2014_f2Patch.zip)
 * [2014 32位 Runtime]()
 
 #### 64位
 
-* [2014 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2014/2014LV-64WinEng.exe)
+* [2014 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2014LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2014/2014LV-64WinEng.exe)
 * [~~2014 64位 f2Patch~~](https://download.ni.com/support/softlib/labview/labview_development_system/2014/f2/LV2014_f2Patch-64.zip)
 * [2014 64位 Runtime]()
 
@@ -306,18 +306,18 @@
 
 #### 32位
 
-* [2015 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2015/2015LV-WinChn.exe)
-* [2015 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2015/2015LV-WinEng.exe)
-* [2015 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2015/2015LV-WinFre.exe)
-* [2015 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2015/2015LV-WinGer.exe)
-* [2015 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2015/2015LV-WinJpn.exe)
-* [2015 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2015/2015LV-WinKor.exe)
+* [2015 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2015/2015LV-WinChn.exe)
+* [2015 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2015/2015LV-WinEng.exe)
+* [2015 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2015/2015LV-WinFre.exe)
+* [2015 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2015/2015LV-WinGer.exe)
+* [2015 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2015/2015LV-WinJpn.exe)
+* [2015 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2015/2015LV-WinKor.exe)
 * [2015 32位 f3Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2015/LabVIEW%202015%20f3%20Patch/LV2015_f3Patch.exe)
 * [2015 32位 Runtime]()
 
 #### 64位
 
-* [2015 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2015/2015LV-64WinEng.exe)
+* [2015 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2015LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2015/2015LV-64WinEng.exe)
 * [2015 64位 f3Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2015/LabVIEW%202015%20f3%20Patch/LV2015_f3Patch-64.exe)
 * [2015 64位 Runtime]()
 
@@ -383,18 +383,18 @@
 
 #### 32位
 
-* [2017 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017/2017LV-WinChn.exe)
-* [2017 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017/2017LV-WinEng.exe)
-* [2017 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017/2017LV-WinFre.exe)
-* [2017 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017/2017LV-WinGer.exe)
-* [2017 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017/2017LV-WinJpn.exe)
-* [2017 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017/2017LV-WinKor.exe)
+* [2017 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2017/2017LV-WinChn.exe)
+* [2017 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2017/2017LV-WinEng.exe)
+* [2017 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2017/2017LV-WinFre.exe)
+* [2017 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2017/2017LV-WinGer.exe)
+* [2017 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2017/2017LV-WinJpn.exe)
+* [2017 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2017/2017LV-WinKor.exe)
 * [2017 32位 f2Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2017/Patches/f2/LV2017_f2Patch.zip)
 * [2017 32位 Runtime]()
 
 #### 64位
 
-* [2017 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017/2017LV-64WinEng.exe)
+* [2017 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2017LV-64WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2017/2017LV-64WinEng.exe)
 * [2017 64位 f2Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2017/Patches/f2/LV2017_f2Patch-64.zip)
 * [2017 64位 Runtime]()
 
@@ -408,18 +408,18 @@
 
 #### 32位
 
-* [2017 SP1 32位 中文](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017%20SP1/2017sp1LV-WinChn.exe)
-* [2017 SP1 32位 英文](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017%20SP1/2017sp1LV-WinEng.exe)
-* [2017 SP1 32位 法语](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017%20SP1/2017sp1LV-WinFre.exe)
-* [2017 SP1 32位 德语](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017%20SP1/2017sp1LV-WinGer.exe)
-* [2017 SP1 32位 日语](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017%20SP1/2017sp1LV-WinJpn.exe)
-* [2017 SP1 32位 韩语](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017%20SP1/2017sp1LV-WinKor.exe)
+* [2017 SP1 32位 中文](http://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/2017sp1LV-WinChn.exe)
+* [2017 SP1 32位 英文](http://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/2017sp1LV-WinEng.exe)
+* [2017 SP1 32位 法语](http://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/2017sp1LV-WinFre.exe)
+* [2017 SP1 32位 德语](http://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/2017sp1LV-WinGer.exe)
+* [2017 SP1 32位 日语](http://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/2017sp1LV-WinJpn.exe)
+* [2017 SP1 32位 韩语](http://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/2017sp1LV-WinKor.exe)
 * [2017 SP1 32位 f4Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/Patches/f4/LV2017SP1_f4Patch.exe)
 * [2017 SP1 32位 Runtime]()
 
 #### 64位
 
-* [2017 SP1 64位 英文](http://download.ni.com/support/softlib/labview/labview\_development\_system/2017%20SP1/2017sp1LV-64WinEng.exe)
+* [2017 SP1 64位 英文](http://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/2017sp1LV-64WinEng.exe)
 * [2017 SP1 64位 f4Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2017%20SP1/Patches/f4/LV2017SP1_f4Patch-64.exe)
 * [2017 SP1 64位 Runtime]()
 
@@ -433,18 +433,18 @@
 
 #### 32位
 
-* [2018 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018/2018LV-WinChn.exe)
-* [2018 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018/2018LV-WinEng.exe)
-* [2018 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018/2018LV-WinFre.exe)
-* [2018 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018/2018LV-WinGer.exe)
-* [2018 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018/2018LV-WinJpn.exe)
-* [2018 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018/2018LV-WinKor.exe)
+* [2018 32位 中文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinChn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2018/2018LV-WinChn.exe)
+* [2018 32位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2018/2018LV-WinEng.exe)
+* [2018 32位 法语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinFre.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2018/2018LV-WinFre.exe)
+* [2018 32位 德语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinGer.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2018/2018LV-WinGer.exe)
+* [2018 32位 日语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinJpn.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2018/2018LV-WinJpn.exe)
+* [2018 32位 韩语](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV-WinKor.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2018/2018LV-WinKor.exe)
 * [2018 32位 f2Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2018/Patches/f2/LV2018_f2Patch.zip)
 * [2018 32位 Runtime]()
 
 #### 64位
 
-* [2018 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV64-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018/2018LV64-WinEng.exe)
+* [2018 64位 英文](http://download.ni.com/evaluation/labview/ekit/other/downloader/2018LV64-WinEng.exe) ----- [备用下载地址](http://download.ni.com/support/softlib/labview/labview_development_system/2018/2018LV64-WinEng.exe)
 * [2018 64位 f2Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2018/Patches/f2/LV2018_f2Patch-64.zip)
 * [2018 64位 Runtime]()
 
@@ -458,18 +458,18 @@
 
 #### 32位
 
-* [2018 SP1 32位 中文](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018%20SP1/2018SP1LV-WinChn.exe)
-* [2018 SP1 32位 英文](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018%20SP1/2018SP1LV-WinEng.exe)
-* [2018 SP1 32位 法语](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018%20SP1/2018SP1LV-WinFre.exe)
-* [2018 SP1 32位 德语](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018%20SP1/2018SP1LV-WinGer.exe)
-* [2018 SP1 32位 日语](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018%20SP1/2018SP1LV-WinJpn.exe)
-* [2018 SP1 32位 韩语](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018%20SP1/2018SP1LV-WinKor.exe)
+* [2018 SP1 32位 中文](http://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/2018SP1LV-WinChn.exe)
+* [2018 SP1 32位 英文](http://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/2018SP1LV-WinEng.exe)
+* [2018 SP1 32位 法语](http://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/2018SP1LV-WinFre.exe)
+* [2018 SP1 32位 德语](http://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/2018SP1LV-WinGer.exe)
+* [2018 SP1 32位 日语](http://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/2018SP1LV-WinJpn.exe)
+* [2018 SP1 32位 韩语](http://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/2018SP1LV-WinKor.exe)
 * [2018 SP1 32位 f4Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/Patches/f4/LV2018SP1_f4Patch.exe)
 * [2018 SP1 32位 Runtime]()
 
 #### 64位
 
-* [2018 SP1 64位 英文](http://download.ni.com/support/softlib/labview/labview\_development\_system/2018%20SP1/2018SP1LV64-WinEng.exe)
+* [2018 SP1 64位 英文](http://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/2018SP1LV64-WinEng.exe)
 * [2018 SP1 64位 f4Patch](https://download.ni.com/support/softlib/labview/labview_development_system/2018%20SP1/Patches/f4/LV2018SP1_f4Patch-64.exe)
 * [2018 SP1 64位 Runtime]()
 
