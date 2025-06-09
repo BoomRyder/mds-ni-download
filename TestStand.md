@@ -2,6 +2,8 @@
 
 **说明：以下所有下载链接均验证过能正常下载，2019及以后的版本需要打开链接进行真人验证，其他版本可直接下载**
 
+## [![](BaiduNetdisk.png)百度网盘](https://pan.baidu.com/s/56sbCzUAu4cSkN-Obo8XAXw)
+
 ## TestStand 4
 
 * [4.0.1 32位](https://download.ni.com/evaluation/teststand/pc/TestStand401f1.exe)
