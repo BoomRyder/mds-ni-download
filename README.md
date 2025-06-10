@@ -19,7 +19,7 @@
 ## 核心资源导航
 
 * 🔗 [**LabVIEW 各版本下载链接**](LabVIEW.md)：涵盖 LabVIEW 2009 至 2025 Q1 的官方正式版及补丁包，含 32/64 位适配信息。
-* 🔗 [**TestStand 各版本下载链接**](TestStand.md)：涵盖 TestStand 4.0 至 2025 Q2 的各版本资源，区分平台适配说明。
+* 🔗 [**TestStand 各版本下载链接**](TestStand.md)：涵盖 TestStand 4.x 至 2025 Q2 的各版本资源，区分平台适配说明。
 
 ## 使用说明
 
