@@ -20,8 +20,8 @@
 
 * 🔗 [**LabVIEW 各版本下载链接**](LabVIEW.md)：涵盖 LabVIEW 2009 至 2025 Q3 的官方正式版及补丁包，含 32/64 位适配信息。
 * 🔗 [**TestStand 各版本下载链接**](TestStand.md)：涵盖 TestStand 4.x 至 2025 Q3 的各版本资源，区分平台适配说明。
-* 🔗 [**VSA 视觉采集软件 各版本下载链接**](VisionAcquisitionSoftware.md)：涵盖 VSA 2012 至 2025 Q1 的各版本资源，区分平台适配说明。
-* 🔗 [**VDM 视觉开发模块 各版本下载链接**](VisionDevelopmentModule.md)：涵盖 VDM 2010 至 2025 Q1 的各版本资源，区分平台适配说明。
+* 🔗 [**VSA 视觉采集软件 各版本下载链接**](VisionAcquisitionSoftware.md)：涵盖 VSA 2012 至 2025 Q3 的各版本资源，区分平台适配说明。
+* 🔗 [**VDM 视觉开发模块 各版本下载链接**](VisionDevelopmentModule.md)：涵盖 VDM 2010 至 2025 Q3 的各版本资源，区分平台适配说明。
 
 ## 使用说明
 
