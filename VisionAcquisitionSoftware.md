@@ -68,3 +68,4 @@
 ## VAS 2025
 
 * [2025Q1 32位/64位](https://download.ni.com/support/nipkg/products/ni-v/ni-vision-acquisition/25.0/offline/ni-vision-acquisition_25.0.0.49273-0+f121_offline.iso)
+* [2025Q3 32位/64位](https://download.ni.com/support/nipkg/products/ni-v/ni-vision-acquisition/25.5/offline/ni-vision-acquisition_25.5.0.49263-0+f111_offline.iso)

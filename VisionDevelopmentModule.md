@@ -97,4 +97,6 @@
 
 * [2025Q1 32位/64位](https://download.ni.com/support/nipkg/products/ni-v/ni-vision-development-module/25.0/offline/ni-vision-development-module_25.0.0_offline.iso)
 * [2025Q1 Runtime 32位/64位](https://download.ni.com/support/nipkg/products/ni-v/ni-vision-Runtime/25.0/offline/ni-vision-Runtime_25.0.0_offline.iso)
+* [2025Q3 32位/64位](https://download.ni.com/support/nipkg/products/ni-v/ni-vision-development-module/25.5/offline/ni-vision-development-module_25.5.0_offline.iso)
+* [2025Q3 Runtime 32位/64位](https://download.ni.com/support/nipkg/products/ni-v/ni-vision-runtime/25.5/offline/ni-vision-runtime_25.5.0_offline.iso)
 
