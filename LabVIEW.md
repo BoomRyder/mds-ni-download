@@ -836,7 +836,7 @@
 #### 32位
 
 * [2025Q3 32位 中文](https://download.ni.com/support/nipkg/products/ni-l/ni-labview-2025-x86-zh-cn/25.3/offline/ni-labview-2025-x86-zh-cn_25.3.0_offline.iso)
-* [2025Q3 32位 中文包含驱动](https://download.ni.com/support/nipkg/products/ni-l/ni-labview-2025-x86-zh-cn/25.5/offline/ni-labview-2025-x86-zh-cn_25.5.0.49251-0+f99_offline.iso)
+* [2025Q3 32位 中文包含驱动](https://download.ni.com/support/nipkg/products/ni-l/ni-labview-2025-x86-zh-cn/25.5/offline/ni-labview-2025-x86-zh-cn_25.5.0.49252-0+f100_offline.iso)
 * [2025Q3 32位 英文](https://download.ni.com/support/nipkg/products/ni-l/ni-labview-2025-x86/25.3/offline/ni-labview-2025-x86_25.3.0_offline.iso)
 * [2025Q3 32位 英文包含驱动](https://download.ni.com/support/nipkg/products/ni-l/ni-labview-2025-x86/25.5/offline/ni-labview-2025-x86_25.5.0.49251-0+f99_offline.iso)
 * [2025Q3 32位 法语](https://download.ni.com/support/nipkg/products/ni-l/ni-labview-2025-x86-fr/25.3/offline/ni-labview-2025-x86-fr_25.3.0_offline.iso)
