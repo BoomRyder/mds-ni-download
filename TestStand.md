@@ -120,3 +120,9 @@
 * [2025Q2 32位](https://download.ni.com/support/nipkg/products/ni-t/ni-teststand-2024-x86/24.9/offline/ni-teststand-2024-x86_24.9.0_offline.iso)
 * [2025Q2 64位](https://download.ni.com/support/nipkg/products/ni-t/ni-teststand-2024/24.9/offline/ni-teststand-2024_24.9.0_offline.iso)
 
+## TestStand 2025Q3
+
+* [2025Q3 32位](https://download.ni.com/support/nipkg/products/ni-t/ni-teststand-2025-x86/25.5/offline/ni-teststand-2025-x86_25.5.0_offline.iso)
+* [2025Q3 64位](https://download.ni.com/support/nipkg/products/ni-t/ni-teststand-2025/25.5/offline/ni-teststand-2025_25.5.0_offline.iso)
+
+
